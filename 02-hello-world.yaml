@@ -2,7 +2,7 @@
   hosts: web
   tasks:
     - name: print the msg
-      ansible.builtin.ping:
+      ansible.builtin.debug:
        msg: "Hi this this satish"
 
 

@@ -1,0 +1,8 @@
+- name: PING
+  hosts: web
+  tasks:
+    - name: print the msg
+      ansible.builtin.ping:
+       msg: "Hi this this satish"
+
+
